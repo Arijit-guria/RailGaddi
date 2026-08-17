@@ -1,0 +1,17 @@
+{
+  "name": "RailGaadi — Live Train Journey Visualization",
+  "short_name": "RailGaadi",
+  "description": "Live railway tracking, vector maps, weather intelligence, terrain elevation profiles, and journey analytics for Indian Railways.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

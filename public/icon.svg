@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="trainNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+
+  <!-- Track Rails Perspective Lines -->
+  <path d="M 48,68 L 86,88 L 86,84 L 61,68 Z" fill="#0f172a" />
+  <path d="M 61,68 L 95,79 L 95,75 L 75,68 Z" fill="#0f172a" />
+  <path d="M 52,67 C 40,76 31,76 31,76 L 45,67 Z" fill="#0f172a" opacity="0.8" />
+
+  <!-- Train Body Aerodynamic Outline -->
+  <path d="M 6,43 L 37,31 C 48,27 63,28 73,35 C 80,40 82,53 79,62 C 75,70 60,68 56,68 C 45,68 34,60 25,54 L 6,43 Z" fill="url(#trainNavy)" />
+
+  <!-- White Cockpit Windshield Frame -->
+  <path d="M 40,30 C 52,27 67,29 74,37 C 78,42 78,52 74,58 C 68,64 56,64 50,62 C 43,59 39,47 40,30 Z" fill="#ffffff" />
+  <!-- Windshield Glass -->
+  <path d="M 44,32 C 54,30 67,32 72,39 C 75,43 75,50 71,54 C 66,59 56,59 52,57 C 47,54 44,45 44,32 Z" fill="#0f172a" />
+
+  <!-- Front Nose Bumper -->
+  <path d="M 56,57 C 62,56 70,57 74,60 C 76,62 76,65 73,66 C 68,68 60,67 56,63 Z" fill="#0f172a" />
+
+  <!-- Dual Circular Headlights -->
+  <circle cx="62" cy="63" r="2.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.8" />
+  <circle cx="76" cy="62" r="2.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.8" />
+
+  <!-- Side Windows & Passenger Doors -->
+  <path d="M 14,42 L 15,47 M 19,40 L 20,46 M 24,38 L 25,45 M 30,36 L 31,43 M 35,34 L 36,42" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+  <path d="M 21,39 L 22,50 M 32,35 L 33,47" stroke="#0f172a" stroke-width="1.5" />
+
+  <!-- Speed Stripe Accent -->
+  <path d="M 5,48 L 48,67" stroke="url(#accentBlue)" stroke-width="2" stroke-linecap="round" />
+</svg>
